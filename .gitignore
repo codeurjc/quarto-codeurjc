@@ -1,0 +1,4 @@
+# Salida de quarto render (solo en la raiz: la extension lleva .html propios)
+/*.html
+/*_files/
+.quarto/
