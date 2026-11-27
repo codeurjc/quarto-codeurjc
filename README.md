@@ -10,18 +10,21 @@ repositorio de la asignatura DAD para usarlo en cualquier presentación.
 Proyecto nuevo, con una presentación de ejemplo que enseña todo lo que trae:
 
 ```bash
-quarto use template ~/git/quarto-codeurjc
+quarto use template codeurjc/quarto-codeurjc
 ```
-
-Desde una carpeta local, `quarto use template` copia todo lo que haya en ella,
-aunque esté en `.gitignore`: si has renderizado `template.qmd` aquí, borra antes
-`template.html` y `template_files/`.
 
 Proyecto que ya existe, solo la extensión:
 
 ```bash
-quarto add ~/git/quarto-codeurjc
+quarto add codeurjc/quarto-codeurjc
 ```
+
+Para actualizarla más adelante, se vuelve a ejecutar `quarto add`.
+
+También funciona con una copia local (`quarto use template ~/git/quarto-codeurjc`),
+pero entonces Quarto copia todo lo que haya en la carpeta, aunque esté en
+`.gitignore`: si has renderizado `template.qmd` ahí, borra antes `template.html`
+y `template_files/`.
 
 Y en la cabecera de cada presentación:
 
