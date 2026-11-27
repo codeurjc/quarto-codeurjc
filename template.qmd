@@ -6,6 +6,13 @@ author:
   - Otra Persona
 date: today
 date-format: "D [de] MMMM [de] YYYY"
+# Tras la portada sale una diapositiva con la licencia. Con un codigo de
+# Creative Commons basta: el nombre en espanol y el enlace los pone la
+# plantilla. El titular es `copyright` o, si no esta, los autores.
+license: "CC BY-SA"
+copyright:
+  holder: Nombre Apellido y Otra Persona
+  year: 2026
 format: codeurjc-revealjs
 ---
 

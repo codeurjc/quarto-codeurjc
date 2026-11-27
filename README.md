@@ -35,9 +35,41 @@ subtitle: "Asignatura o evento"
 author:
   - Nombre Apellido
 date: today
+license: "CC BY-SA"
 format: codeurjc-revealjs
 ---
 ```
+
+## Licencia
+
+Tras la portada va una diapositiva «Licencia», como en las transparencias
+originales. Sale de los campos estándar de Quarto `license` y `copyright`:
+
+```yaml
+license: "CC BY-SA"          # o CC BY, CC BY-NC-SA, CC BY-ND, CC0...
+copyright:                   # opcional
+  holder: Ana Pérez y Luis Gil
+  year: 2026
+```
+
+Con un código de Creative Commons basta: la plantilla pone el nombre oficial en
+español («Atribución-CompartirIgual 4.0 Internacional») y el enlace a
+`…/deed.es`. Otra licencia se describe con `text` y, si la tiene, `url`:
+
+```yaml
+license:
+  text: "Licencia interna"
+  url: "https://example.org/licencia"
+```
+
+- Sin `copyright`, el titular son los autores y el año sale de `date` (o el
+  actual, si `date` es `today`). `copyright` también admite una frase entera:
+  `copyright: "2026 CodeURJC"`.
+- Sin `license`, Quarto avisa al renderizar y no hay diapositiva de licencia.
+- `license-slide: false` la quita sin aviso. (`license: false` no vale: Quarto
+  exige que `license` sea texto o un objeto.)
+- Si el mazo ya trae su propia diapositiva con la clase `.nota-licencia`, no se
+  añade otra.
 
 Las opciones de reveal.js se pueden seguir cambiando por mazo:
 
@@ -53,6 +85,7 @@ format:
 |---|---|
 | Portada | Logo grande centrado, título y subtítulo en rojo, fecha arriba a la derecha y banda negra con los autores. Sin `author` no se pinta la banda. |
 | Diapositivas | Barra roja arriba, título en rojo, viñetas de primer nivel en verde, logo pequeño arriba a la derecha y número abajo a la derecha. 1050×700. |
+| Licencia | Tras la portada, una diapositiva con el copyright y la licencia de la cabecera. Ver [Licencia](#licencia). |
 | `title-slides` | Una diapositiva que empieza con `---` y sin título recibe el de la anterior. Se desactiva con `title-slides: false`. |
 | `show-index` | Antes de cada sección `#` pone un índice con la sección actual en negrita. Se desactiva con `show-index: false` (por ejemplo, si el mazo trae su propia diapositiva de contenidos). |
 | Ajuste automático | Si el contenido se sale por abajo, reduce esa diapositiva lo justo para que quepa (hasta un tercio). La portada no se toca. |
@@ -91,5 +124,6 @@ renderizan con el mismo HTML y el mismo CSS.
 | `_extensions/codeurjc/_logo.scss` | El logo de la portada, incrustado. |
 | `_extensions/codeurjc/ajuste.html` | El ajuste automático. |
 | `_extensions/codeurjc/codigo-envuelto.html` | El partido de líneas largas. |
+| `_extensions/codeurjc/license.lua` | El filtro que pone la diapositiva de licencia. |
 | `_extensions/codeurjc/title-slides.lua`, `setext.lua` | El filtro `title-slides` (con `show-index`). |
 | `template.qmd` | La presentación de ejemplo. |

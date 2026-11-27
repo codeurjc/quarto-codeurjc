@@ -31,9 +31,12 @@ contributes:
       include-in-header: codigo-envuelto.html
       # Encaja el contenido que se sale por abajo reduciendo esa diapositiva.
       include-after-body: ajuste.html
-      # `title-slides` repone el titulo en las diapositivas que empiezan con
-      # `---`; `show-index` pone un indice antes de cada seccion `#`.
+      # `license` pone tras la portada una diapositiva con la licencia, sacada
+      # de los campos `license` y `copyright` de la cabecera. `title-slides`
+      # repone el titulo en las diapositivas que empiezan con `---`;
+      # `show-index` pone un indice antes de cada seccion `#`.
       filters:
+        - license.lua
         - title-slides.lua
       title-slides: true
       show-index: true
