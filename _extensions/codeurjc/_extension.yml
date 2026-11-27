@@ -1,6 +1,6 @@
 title: codeurjc
 author: Patxi Gortázar
-version: 1.0.0
+version: 1.1.0
 quarto-required: ">=1.4.0"
 contributes:
   formats:
@@ -22,13 +22,12 @@ contributes:
       # Al exportar a PDF, una diapositiva por pagina.
       pdf-max-pages-per-slide: 1
       pdf-separate-fragments: false
-      # reveal.js ignora `code-overflow: wrap`; esto es lo que parte las lineas
-      # largas de los listados en vez de dejar que se salgan por la derecha.
-      # Sin numeros de linea: al partir una linea larga, el trozo partido se
-      # meteria bajo la columna de numeros y se comeria el principio.
+      # Las lineas largas de los listados se parten (`wrap-code`, ver
+      # code-wrap.lua). Sin numeros de linea: el trozo partido se meteria bajo
+      # la columna de numeros y se comeria el principio.
       code-line-numbers: false
       code-overflow: wrap
-      include-in-header: codigo-envuelto.html
+      wrap-code: true
       # Encaja el contenido que se sale por abajo reduciendo esa diapositiva.
       include-after-body: ajuste.html
       # `license` pone tras la portada una diapositiva con la licencia, sacada
@@ -37,6 +36,7 @@ contributes:
       # `show-index` pone un indice antes de cada seccion `#`.
       filters:
         - license.lua
+        - code-wrap.lua
         - title-slides.lua
       title-slides: true
       show-index: true

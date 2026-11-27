@@ -89,7 +89,7 @@ format:
 | `title-slides` | Una diapositiva que empieza con `---` y sin título recibe el de la anterior. Se desactiva con `title-slides: false`. |
 | `show-index` | Antes de cada sección `#` pone un índice con la sección actual en negrita. Se desactiva con `show-index: false` (por ejemplo, si el mazo trae su propia diapositiva de contenidos). |
 | Ajuste automático | Si el contenido se sale por abajo, reduce esa diapositiva lo justo para que quepa (hasta un tercio). La portada no se toca. |
-| Código | Las líneas largas se parten en vez de salirse por la derecha. Por eso no hay números de línea: el trozo partido quedaría debajo de ellos. |
+| Código | Las líneas largas se parten en vez de salirse por la derecha. Por eso no hay números de línea: el trozo partido quedaría debajo de ellos. Con `wrap-code: false` no se parten; entonces se pueden recuperar los números con `code-line-numbers: true`. |
 | PDF | Una diapositiva por página al imprimir desde el navegador (`?print-pdf`). |
 
 Clases para el contenido:
@@ -123,7 +123,7 @@ renderizan con el mismo HTML y el mismo CSS.
 | `_extensions/codeurjc/codeurjc.scss` | El tema. |
 | `_extensions/codeurjc/_logo.scss` | El logo de la portada, incrustado. |
 | `_extensions/codeurjc/ajuste.html` | El ajuste automático. |
-| `_extensions/codeurjc/codigo-envuelto.html` | El partido de líneas largas. |
+| `_extensions/codeurjc/code-wrap.lua`, `codigo-envuelto.html` | El partido de líneas largas (`wrap-code`). |
 | `_extensions/codeurjc/license.lua` | El filtro que pone la diapositiva de licencia. |
 | `_extensions/codeurjc/title-slides.lua`, `setext.lua` | El filtro `title-slides` (con `show-index`). |
 | `template.qmd` | La presentación de ejemplo. |
