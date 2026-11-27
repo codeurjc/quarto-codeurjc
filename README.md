@@ -13,6 +13,10 @@ Proyecto nuevo, con una presentación de ejemplo que enseña todo lo que trae:
 quarto use template ~/git/quarto-codeurjc
 ```
 
+Desde una carpeta local, `quarto use template` copia todo lo que haya en ella,
+aunque esté en `.gitignore`: si has renderizado `template.qmd` aquí, borra antes
+`template.html` y `template_files/`.
+
 Proyecto que ya existe, solo la extensión:
 
 ```bash
