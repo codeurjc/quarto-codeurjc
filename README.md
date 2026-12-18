@@ -84,7 +84,8 @@ format:
 | | |
 |---|---|
 | Portada | Logo grande centrado, título y subtítulo en rojo, fecha arriba a la derecha y banda negra con los autores. Sin `author` no se pinta la banda. |
-| Diapositivas | Barra roja arriba, título en rojo, viñetas de primer nivel en verde, logo pequeño arriba a la derecha y número abajo a la derecha. 1050×700. |
+| Diapositivas | Barra roja arriba, título en rojo, viñetas de primer nivel en verde, logo pequeño arriba a la derecha y número abajo a la derecha. |
+| Formato | 16:9, a 1280×720. Un mazo puede pedir otro tamaño en su cabecera (`width` y `height`), pero tiene que ser 16:9: si no lo es, el render falla. |
 | Licencia | Tras la portada, una diapositiva con el copyright y la licencia de la cabecera. Ver [Licencia](#licencia). |
 | `title-slides` | Una diapositiva que empieza con `---` y sin título recibe el de la anterior. Se desactiva con `title-slides: false`. |
 | `show-index` | Antes de cada sección `#` pone un índice con la sección actual en negrita. Se desactiva con `show-index: false` (por ejemplo, si el mazo trae su propia diapositiva de contenidos). |
